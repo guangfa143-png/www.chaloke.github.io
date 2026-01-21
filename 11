@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chaloke Dot Com – เส้นทางสู่การลงทุนอย่างเป็นระบบ</title>
+<meta name="description" content="เรียนรู้การลงทุนหุ้นจากปรมาจารย์ผู้มีประสบการณ์กว่า 40 ปี พร้อมกลยุทธ์ที่พิสูจน์แล้วจากตลาดหุ้นไทยและต่างประเทศ">
+<meta name="keywords" content="ลงทุนหุ้น, การวิเคราะห์เทคนิค, คอร์สหุ้น, ชุมชนนักลงทุน, โฉลก สัมพันธารักษ์">
+<meta property="og:image" content="https://i.postimg.cc/N0ZYFXqC/tai-guo-gu-piao-shou-ye.webp">
+<meta property="og:site_name" content="Chaloke Dot Com">
+<style>
+/* Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Sarabun', 'Kanit', 'Prompt', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header Styles */
+.header {
+    background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
+    color: white;
+    padding: 15px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M0,0 L100,0 L100,100 Z" fill="rgba(255,255,255,0.05)"/></svg>');
+    opacity: 0.1;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-img {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+}
+
+.logo-subtext {
+    font-size: 14px;
+    color: rgba(255,255,255,0.8);
+    margin-top: 4px;
+}
+
+.cta-button {
+    background: linear-gradient(135deg, #00C853 0%, #64DD17 100%);
+    color: white;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0,200,83,0.3);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0,200,83,0.4);
+}
+
+.cta-button:active {
+    transform: translateY(0);
+}
+
+/* Hero Section */
+.hero {
+    padding: 80px 0;
+    background: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+.hero-text h1 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #1a237e;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+    color: #00C853;
+    display: block;
+}
+
+.hero-text p {
+    font-size: 18px;
+    color: #546e7a;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.hero-image {
+    position: relative;
+}
+
+.hero-img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.hero-img:hover {
+    transform: scale(1.02);
+}
+
+/* Stats Section */
+.stats {
+    background: white;
+    padding: 60px 0;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    margin-top: 20px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+}
+
+.stat-item:hover {
+    transform: translateY(-5px);
+}
+
+.stat-number {
+    font-size: 48px;
+    font-weight: 700;
+    color: #1a237e;
+    margin-bottom: 10px;
+}
+
+.stat-text {
+    font-size: 16px;
+    color: #546e7a;
+}
+
+/* Course Sections */
+.section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1a237e;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #00C853, #64DD17);
+    border-radius: 2px;
+}
+
+.section-title p {
+    font-size: 18px;
+    color: #546e7a;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Moving Average Section */
+.moving-average {
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.content-image {
+    position: relative;
+}
+
+.content-img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    background: white;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.content-text h3 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #1a237e;
+    margin-bottom: 20px;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+th {
+    background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tr:hover {
+    background: #f5f5f5;
+}
+
+/* Teacher Section */
+.teacher {
+    background: white;
+}
+
+.teacher-card {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 40px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e3f2fd 100%);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.teacher-image {
+    position: relative;
+}
+
+.teacher-img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.teacher-info h3 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a237e;
+    margin-bottom: 10px;
+}
+
+.teacher-title {
+    font-size: 18px;
+    color: #546e7a;
+    margin-bottom: 20px;
+}
+
+.teacher-desc {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #37474f;
+    margin-bottom: 25px;
+}
+
+.teacher-features {
+    list-style: none;
+}
+
+.teacher-features li {
+    padding: 10px 0;
+    padding-left: 30px;
+    position: relative;
+    font-size: 16px;
+    color: #37474f;
+}
+
+.teacher-features li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: #00C853;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* Investment Strategy */
+.investment-strategy {
+    background: linear-gradient(135deg, #f1f8e9 0%, #dcedc8 100%);
+}
+
+.strategy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.strategy-card {
+    background: white;
+    border-radius: 15px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.strategy-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, #00C853, #64DD17);
+}
+
+.strategy-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+.strategy-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #1a237e;
+}
+
+.strategy-card h4 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #1a237e;
+    margin-bottom: 15px;
+}
+
+.strategy-card p {
+    font-size: 16px;
+    color: #546e7a;
+    line-height: 1.6;
+}
+
+/* Who Should Join */
+.who-join {
+    background: white;
+}
+
+.join-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.join-card {
+    background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.join-card:hover {
+    transform: translateY(-5px);
+}
+
+.join-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: #1a237e;
+}
+
+.join-card h4 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #1a237e;
+    margin-bottom: 10px;
+}
+
+.join-card p {
+    font-size: 14px;
+    color: #546e7a;
+    line-height: 1.5;
+}
+
+/* Special Offer */
+.special-offer {
+    background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.special-offer::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 50%);
+}
+
+.offer-content {
+    position: relative;
+    z-index: 1;
+}
+
+.offer-content h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.offer-content p {
+    font-size: 20px;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.9);
+}
+
+.offer-highlight {
+    background: rgba(255,255,255,0.1);
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 600px;
+    margin: 40px auto;
+    border: 2px solid rgba(0,200,83,0.3);
+}
+
+.offer-highlight h3 {
+    font-size: 28px;
+    color: #00C853;
+    margin-bottom: 15px;
+}
+
+/* Image Gallery */
+.image-gallery {
+    padding: 60px 0;
+    background: white;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.gallery-item {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+}
+
+.gallery-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Footer */
+.footer {
+    background: #263238;
+    color: white;
+    padding: 60px 0 30px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 50px;
+    margin-bottom: 40px;
+}
+
+.footer-logo {
+    margin-bottom: 20px;
+}
+
+.footer-logo img {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+.footer-links h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #cfd8dc;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #b0bec5;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #00C853;
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    color: #b0bec5;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .hero-content,
+    .content-grid,
+    .teacher-card,
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .stats-grid,
+    .strategy-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .join-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .hero-text h1 {
+        font-size: 36px;
+    }
+    
+    .section-title h2 {
+        font-size: 32px;
+    }
+    
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    
+    .stats-grid,
+    .strategy-grid,
+    .join-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-text h1 {
+        font-size: 28px;
+    }
+    
+    .section {
+        padding: 60px 0;
+    }
+    
+    .teacher-card {
+        padding: 25px;
+    }
+    
+    .offer-content h2 {
+        font-size: 32px;
+    }
+    
+    .logo-img {
+        width: 150px;
+    }
+}
+
+/* Animation Classes */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.slide-in-left {
+    opacity: 0;
+    transform: translateX(-50px);
+    animation: slideInLeft 0.6s ease forwards;
+}
+
+@keyframes slideInLeft {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.slide-in-right {
+    opacity: 0;
+    transform: translateX(50px);
+    animation: slideInRight 0.6s ease forwards;
+}
+
+@keyframes slideInRight {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Interactive Elements */
+.highlight-card {
+    background: linear-gradient(135deg, #fff8e1 0%, #ffecb3 100%);
+    border-left: 5px solid #ff9800;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 30px 0;
+}
+
+.highlight-card h4 {
+    color: #e65100;
+    margin-bottom: 10px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(135deg, #1a237e 0%, #00C853 100%);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(135deg, #283593 0%, #64DD17 100%);
+}
+
+/* Loading Animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid #f3f3f3;
+    border-top: 3px solid #00C853;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Tooltip */
+.tooltip {
+    position: relative;
+    display: inline-block;
+    border-bottom: 1px dotted #666;
+    cursor: help;
+}
+
+.tooltip .tooltip-text {
+    visibility: hidden;
+    width: 200px;
+    background: #333;
+    color: white;
+    text-align: center;
+    border-radius: 6px;
+    padding: 10px;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 14px;
+}
+
+.tooltip:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* LINE Button Styles */
+.line-button {
+    display: inline-block;
+    background: #06C755;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(6, 199, 85, 0.3);
+    margin: 20px 0;
+}
+
+.line-button:hover {
+    background: #05a946;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(6, 199, 85, 0.4);
+}
+
+.line-button i {
+    margin-right: 10px;
+}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+<!-- Header with Logo -->
+<header class="header">
+    <div class="container">
+        <div class="header-content">
+            <div class="logo">
+                <img src="https://i.postimg.cc/hPQL7Wmf/wang-zhanloog-tu-pian.png" alt="Chaloke Dot Com Logo" class="logo-img">
+            </div>
+            <button onclick="joinLINE()" class="cta-button">
+                <i class="fab fa-line"></i> เข้าร่วมชุมชนฟรี
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <div class="hero-text fade-in">
+                <h1>เปลี่ยนการลงทุน<br>สู่<span>ความมั่งคั่งที่ยั่งยืน</span></h1>
+                <p>เรียนรู้กลยุทธ์การลงทุนจากปรมาจารย์ผู้มีประสบการณ์กว่า 40 ปี ในตลาดหุ้นไทยและต่างประเทศ เข้าร่วมชุมชนนักลงทุนที่มุ่งเน้นผลตอบแทนที่เหนือกว่า</p>
+                <button onclick="joinLINE()" class="cta-button" style="padding: 16px 40px; font-size: 18px;">
+                    <i class="fas fa-rocket"></i> เริ่มต้นเรียนรู้ฟรีวันนี้
+                </button>
+            </div>
+            <div class="hero-image slide-in-right">
+                <img src="https://i.postimg.cc/N0ZYFXqC/tai-guo-gu-piao-shou-ye.webp" alt="การลงทุนอย่างมืออาชีพ" class="hero-img">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats Section -->
+<section class="stats">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-item fade-in">
+                <div class="stat-number">40+</div>
+                <div class="stat-text">ปีประสบการณ์ในตลาด</div>
+            </div>
+            <div class="stat-item fade-in" style="animation-delay: 0.1s">
+                <div class="stat-number">187%</div>
+                <div class="stat-text">ผลตอบแทนเฉลี่ยต่อปี</div>
+            </div>
+            <div class="stat-item fade-in" style="animation-delay: 0.2s">
+                <div class="stat-number">94%</div>
+                <div class="stat-text">ความแม่นยำในการวิเคราะห์</div>
+            </div>
+            <div class="stat-item fade-in" style="animation-delay: 0.3s">
+                <div class="stat-number">5000+</div>
+                <div class="stat-text">สมาชิกในชุมชน</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Image Gallery -->
+<section class="image-gallery">
+    <div class="container">
+        <div class="section-title fade-in">
+            <h2>ตัวอย่างภาพการวิเคราะห์</h2>
+            <p>ภาพจริงจากผลงานการวิเคราะห์และระบบการลงทุนของเรา</p>
+        </div>
+        <div class="gallery-grid">
+            <div class="gallery-item fade-in">
+                <img src="https://i.postimg.cc/SQv3cMZL/FB-guang-gao1.jpg" alt="การวิเคราะห์หุ้น 1" class="gallery-img">
+            </div>
+            <div class="gallery-item fade-in" style="animation-delay: 0.1s">
+                <img src="https://i.postimg.cc/tR3nx3Rt/tai-guo-zou-shi2.png" alt="การวิเคราะห์หุ้น 2" class="gallery-img">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Moving Average Section -->
+<section class="section moving-average">
+    <div class="container">
+        <div class="section-title fade-in">
+            <h2>ศาสตร์แห่งเส้นค่าเฉลี่ยเคลื่อนที่</h2>
+            <p>เครื่องมือพื้นฐานที่นักลงทุนมืออาชีพใช้ตัดสินใจเข้าออกตลาดอย่างมีประสิทธิภาพ</p>
+        </div>
+        <div class="content-grid">
+            <div class="content-image slide-in-left">
+                <img src="https://i.postimg.cc/tR3nx3Rt/tai-guo-zou-shi2.png" alt="กราฟเส้นค่าเฉลี่ยเคลื่อนที่" class="content-img">
+            </div>
+            <div class="content-text slide-in-right">
+                <h3>เส้นค่าเฉลี่ยเคลื่อนที่ (Moving Average)</h3>
+                <p>เส้นค่าเฉลี่ยเคลื่อนที่แสดงถึงต้นทุนเฉลี่ยของการถือหุ้นของนักลงทุนทุกคนในช่วงเวลาที่ผ่านมา เป็นเครื่องมือสำคัญในการวิเคราะห์แนวโน้มและจุดเข้าออกที่ดีที่สุด</p>
+                
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>เงื่อนไข</th>
+                                <th>สถานะเหนือเส้น 20MA</th>
+                                <th>สถานะใต้เส้น 20MA</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>แนวโน้ม</strong></td>
+                                <td>แนวโน้มขาขึ้นแข็งแกร่ง</td>
+                                <td>แนวโน้มขาลงหรือปรับฐาน</td>
+                            </tr>
+                            <tr>
+                                <td><strong>กลยุทธ์</strong></td>
+                                <td>ซื้อสะสมหรือถือครอง</td>
+                                <td>รอสัญญาณกลับตัวหรือลดพอร์ต</td>
+                            </tr>
+                            <tr>
+                                <td><strong>การยืนยัน</strong></td>
+                                <td>ร่วมกับปริมาณซื้อขายเพิ่มขึ้น</td>
+                                <td>ร่วมกับแรงขายยังมีอยู่</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                
+                <a href="javascript:void(0)" onclick="joinLINE()" class="line-button" style="margin-top: 30px;">
+                    <i class="fab fa-line"></i> สอบถามเพิ่มเติมเกี่ยวกับเทคนิคนี้
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Teacher Section -->
+<section class="section teacher">
+    <div class="container">
+        <div class="section-title fade-in">
+            <h2>ปรมาจารย์ผู้ถ่ายทอดศาสตร์การลงทุน</h2>
+            <p>เรียนรู้จากประสบการณ์จริงในตลาดหุ้นกว่า 4 ทศวรรษ</p>
+        </div>
+        <div class="teacher-card fade-in">
+            <div class="teacher-image">
+                <img src="https://i.postimg.cc/qqCKPyXJ/fb-guang-gao2.png" alt="โฉลก สัมพันธารักษ์" class="teacher-img">
+            </div>
+            <div class="teacher-info">
+                <h3>โฉลก สัมพันธารักษ์</h3>
+                <div class="teacher-title">ปรมาจารย์แห่งการลงทุน | ผู้ก่อตั้ง Chaloke Dot Com</div>
+                <p class="teacher-desc">ด้วยประสบการณ์ในตลาดการเงินมากกว่า 40 ปี โฉลก สัมพันธารักษ์ ได้สร้างผลงานที่เป็นที่ยอมรับในวงการการลงทุนของประเทศไทย และเป็นที่ปรึกษาด้านการลงทุนให้กับสถาบันการเงินชั้นนำหลายแห่ง</p>
+                
+                <ul class="teacher-features">
+                    <li>ปรมาจารย์แห่งการลงทุนที่มีประสบการณ์ในตลาดมายาวนานกว่า 40 ปี</li>
+                    <li>วิทยากรด้านการลงทุนชื่อดังของประเทศไทย</li>
+                    <li>ผู้ก่อตั้งชมรม CDC ChalokeDotCom ชุมชนแหล่งความรู้ด้าน Technical Analysis</li>
+                    <li>ผู้แต่งหนังสือการลงทุนขายดีหลายเล่ม</li>
+                    <li>ที่ปรึกษาด้านการลงทุนให้กับบริษัทหลักทรัพย์และกองทุนชั้นนำ</li>
+                </ul>
+                
+                <div class="highlight-card">
+                    <h4><i class="fas fa-chart-line"></i> ผลงานล่าสุด</h4>
+                    <p>ใน 12 เดือนที่ผ่านมา หุ้นหลักที่วิเคราะห์มีผลตอบแทนเฉลี่ยเพิ่มขึ้น 187% ช่วยให้สมาชิกหลีกเลี่ยงการปรับตัวลงของตลาดได้ 3 ครั้งติดต่อกัน</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Investment Strategy Section -->
+<section class="section investment-strategy">
+    <div class="container">
+        <div class="section-title fade-in">
+            <h2>กลยุทธ์การลงทุนที่พิสูจน์แล้ว</h2>
+            <p>ระบบที่สามารถนำไปปฏิบัติได้จริง ด้วยความเสี่ยงที่ควบคุมได้</p>
+        </div>
+        <div class="strategy-grid">
+            <div class="strategy-card fade-in">
+                <div class="strategy-icon"><i class="fas fa-chart-bar"></i></div>
+                <h4>ระบบวิเคราะห์แบบองค์รวม</h4>
+                <p>ผสมผสานทั้งการวิเคราะห์พื้นฐาน เทคนิค และพฤติกรรมของตลาด เพื่อหาจังหวะเข้าออกที่เหมาะสมที่สุด</p>
+            </div>
+            <div class="strategy-card fade-in" style="animation-delay: 0.1s">
+                <div class="strategy-icon"><i class="fas fa-robot"></i></div>
+                <h4>โมเดล AI พยากรณ์ราคา</h4>
+                <p>ใช้ระบบปัญญาประดิษฐ์ในการวิเคราะห์ข้อมูลทางประวัติศาสตร์และคาดการณ์แนวโน้มราคาล่วงหน้า 30 วัน</p>
+            </div>
+            <div class="strategy-card fade-in" style="animation-delay: 0.2s">
+                <div class="strategy-icon"><i class="fas fa-shield-alt"></i></div>
+                <h4>ระบบจัดการความเสี่ยง</h4>
+                <p>วางแผนการบริหารพอร์ตที่ชัดเจน โดยกำหนดระดับความเสี่ยงและจุดตัดขาดทุนล่วงหน้า</p>
+            </div>
+        </div>
+        
+        <div style="text-align: center; margin-top: 50px;">
+            <button onclick="joinLINE()" class="cta-button" style="padding: 16px 50px; font-size: 18px;">
+                <i class="fas fa-graduation-cap"></i> เรียนรู้อีก 10 กลยุทธ์การลงทุน
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- Who Should Join -->
+<section class="section who-join">
+    <div class="container">
+        <div class="section-title fade-in">
+            <h2>เหมาะสำหรับใครบ้าง?</h2>
+            <p>ไม่ว่าคุณจะเป็นนักลงทุนประเภทไหน เรามีสิ่งที่เหมาะกับคุณ</p>
+        </div>
+        <div class="join-grid">
+            <div class="join-card fade-in">
+                <div class="join-icon"><i class="fas fa-user-graduate"></i></div>
+                <h4>นักลงทุนมือใหม่</h4>
+                <p>ต้องการเรียนรู้การลงทุนอย่างถูกต้องตั้งแต่เริ่มต้น</p>
+            </div>
+            <div class="join-card fade-in" style="animation-delay: 0.1s">
+                <div class="join-icon"><i class="fas fa-bolt"></i></div>
+                <h4>นักลงทุนระยะสั้น</h4>
+                <p>มองหาสัญญาณเข้าออกที่แม่นยำและรวดเร็ว</p>
+            </div>
+            <div class="join-card fade-in" style="animation-delay: 0.2s">
+                <div class="join-icon"><i class="fas fa-chart-line"></i></div>
+                <h4>นักลงทุนระยะยาว</h4>
+                <p>ต้องการสร้างพอร์ตการลงทุนที่มั่นคงในระยะยาว</p>
+            </div>
+            <div class="join-card fade-in" style="animation-delay: 0.3s">
+                <div class="join-icon"><i class="fas fa-search-dollar"></i></div>
+                <h4>ผู้สนใจการเงิน</h4>
+                <p>ต้องการพัฒนาทักษะการจัดการการเงินและการลงทุน</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Special Offer Section -->
+<section class="section special-offer">
+    <div class="container">
+        <div class="offer-content fade-in">
+            <h2>ข้อเสนอพิเศษสำหรับสมาชิกใหม่</h2>
+            <p>เข้าร่วมวันนี้เพื่อรับสิทธิ์พิเศษที่ไม่ควรพลาดสำหรับนักลงทุนที่ต้องการประสบความสำเร็จ</p>
+            
+            <div class="offer-highlight slide-in-left">
+                <h3><i class="fas fa-gift"></i> ของขวัญต้อนรับสมาชิกใหม่</h3>
+                <p>รับทันทีเมื่อเข้าร่วม: รายชื่อหุ้นเป้าหมาย 7 รายการที่มีศักยภาพเติบโตสูง พร้อมวิเคราะห์เชิงลึกและจุดเข้าซื้อที่เหมาะสม</p>
+            </div>
+            
+            <button onclick="joinLINE()" class="cta-button" style="background: linear-gradient(135deg, #FF9800 0%, #FF5722 100%); padding: 18px 50px; font-size: 20px;">
+                <i class="fas fa-fire"></i> เข้าร่วมฟรี พร้อมรับสิทธิพิเศษ
+            </button>
+            
+            <p style="margin-top: 20px; font-size: 16px;"><i class="fas fa-clock"></i> ข้อเสนอมีจำนวนจำกัด - สมัครก่อนมีสิทธิ์ก่อน</p>
+        </div>
+    </div>
+</section>
+
+<!-- Additional Info -->
+<section class="section" style="background: white;">
+    <div class="container">
+        <div class="section-title fade-in">
+            <h2>จุดแข็งเฉพาะตัวของเรา</h2>
+            <p>สิ่งที่ทำให้เราต่างจากที่อื่น และเป็นประโยชน์ต่อสมาชิกทุกท่าน</p>
+        </div>
+        
+        <div class="content-grid">
+            <div class="content-text slide-in-left">
+                <h3>ทรัพยากรระดับมืออาชีพ</h3>
+                <ul class="teacher-features">
+                    <li><strong>ข้อมูลเรียลไทม์:</strong> อินเตอร์เฟซข้อมูลระดับสถาบันจาก Bloomberg และ Reuters</li>
+                    <li><strong>ระบบติดตาม:</strong> ติดตามกระแสเงินทุนแบบเรียลไทม์โดยไม่มีดีเลย์</li>
+                    <li><strong>การวิเคราะห์เชิงลึก:</strong> ระบบค้นหาหุ้นที่มีศักยภาพแต่ยังไม่เป็นที่รู้จัก</li>
+                    <li><strong>การสนับสนุน:</strong> นักวิเคราะห์เฉพาะตัวให้คำปรึกษา 1 ต่อ 1</li>
+                </ul>
+                
+                <div style="margin-top: 30px;">
+                    <h4 style="color: #d32f2f;"><i class="fas fa-exclamation-triangle"></i> ข้อควรระวัง</h4>
+                    <p style="color: #666; font-size: 14px;">การลงทุนมีความเสี่ยง ผู้ลงทุนควรศึกษาข้อมูลก่อนตัดสินใจลงทุนทุกครั้ง สัญญาณและคำแนะนำทั้งหมดเป็นความเห็นส่วนบุคคล โปรดพิจารณาความเสี่ยงที่ยอมรับได้ของท่าน</p>
+                </div>
+            </div>
+            
+            <div class="content-image slide-in-right">
+                <img src="https://i.postimg.cc/SQv3cMZL/FB-guang-gao1.jpg" alt="โอกาสการลงทุน" class="content-img">
+                <div style="text-align: center; margin-top: 20px;">
+                    <button onclick="joinLINE()" class="cta-button" style="width: 100%; max-width: 300px;">
+                        <i class="fas fa-comment-dots"></i> สอบถามข้อมูลเพิ่มเติม
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Final CTA -->
+<section class="section" style="background: linear-gradient(135deg, #00C853 0%, #64DD17 100%); padding: 60px 0;">
+    <div class="container">
+        <div style="text-align: center; color: white;">
+            <h2 style="font-size: 36px; margin-bottom: 20px;">พร้อมเริ่มต้นการลงทุนอย่างมืออาชีพหรือยัง?</h2>
+            <p style="font-size: 20px; margin-bottom: 30px; opacity: 0.9;">เข้าร่วมชุมชนของเราและเริ่มเรียนรู้วันนี้ ฟรี!</p>
+            
+            <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 40px;">
+                <button onclick="joinLINE()" class="cta-button" style="background: white; color: #00C853; padding: 16px 40px;">
+                    <i class="fab fa-line"></i> เข้าร่วมผ่าน LINE
+                </button>
+                
+                <a href="javascript:void(0)" onclick="scrollToTop()" class="cta-button" style="background: rgba(255,255,255,0.2); border: 2px solid white; padding: 16px 40px;">
+                    <i class="fas fa-arrow-up"></i> กลับไปด้านบน
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-logo">
+                <img src="https://i.postimg.cc/hPQL7Wmf/wang-zhanloog-tu-pian.png" alt="Chaloke Dot Com Logo">
+                <h3 style="margin-top: 15px;">Chaloke Dot Com</h3>
+                <p style="color: #b0bec5; margin-top: 10px;">เส้นทางสู่การลงทุนอย่างเป็นระบบ</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>ติดต่อเรา</h4>
+                <ul>
+                    <li><strong><i class="fab fa-line"></i> LINE Official:</strong> @ChalokeDotCom</li>
+                    <li><strong><i class="fas fa-envelope"></i> อีเมล:</strong> info@chalokedotcom.com</li>
+                    <li><strong><i class="fas fa-clock"></i> เวลาทำการ:</strong> จันทร์-ศุกร์ 9:00-18:00 น.</li>
+                </ul>
+                
+                <div style="margin-top: 30px;">
+                    <h4><i class="fas fa-exclamation-circle"></i> คำแนะนำสำคัญ</h4>
+                    <p style="color: #b0bec5; font-size: 14px; line-height: 1.6;">
+                        ข้อมูลทั้งหมดในเว็บไซต์นี้มีวัตถุประสงค์เพื่อการศึกษาวิจัยเท่านั้น ไม่ถือเป็นคำแนะนำในการลงทุน 
+                        กรุณาปรึกษาที่ปรึกษาการลงทุนก่อนตัดสินใจลงทุนใดๆ
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>© 2024 Chaloke Dot Com. สงวนลิขสิทธิ์ทุกประการ.</p>
+            <p style="margin-top: 10px;">การลงทุนมีความเสี่ยง ผู้ลงทุนอาจสูญเสียเงินต้นได้</p>
+        </div>
+    </div>
+</footer>
+
+<script>
+function joinLINE() {
+    window.open('https://www.metashipp.com/VB9EFA', '_blank');
+}
+
+function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+// Add animation on scroll
+document.addEventListener('DOMContentLoaded', function() {
+    const fadeElements = document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right');
+    
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.animationDelay = entry.target.dataset.delay || '0s';
+                entry.target.classList.add('animated');
+            }
+        });
+    }, {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+    });
+    
+    fadeElements.forEach(el => {
+        observer.observe(el);
+    });
+    
+    // Add loading state to buttons
+    const buttons = document.querySelectorAll('.cta-button, .line-button');
+    buttons.forEach(button => {
+        if (button.getAttribute('onclick') === 'joinLINE()') {
+            button.addEventListener('click', function(e) {
+                const originalHTML = this.innerHTML;
+                this.innerHTML = '<span class="loading"></span> กำลังเปิด...';
+                setTimeout(() => {
+                    this.innerHTML = '<i class="fas fa-check"></i> เปิดแล้ว!';
+                    setTimeout(() => {
+                        this.innerHTML = originalHTML;
+                    }, 1500);
+                }, 1000);
+            });
+        }
+    });
+    
+    // Lazy load images
+    const images = document.querySelectorAll('img');
+    images.forEach(img => {
+        img.loading = 'lazy';
+    });
+});
+</script>
+</body>
+</html>
